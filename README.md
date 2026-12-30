@@ -4,11 +4,20 @@
 
 <br />
 
-# TrustLens
-
+# 🔍 TrustLens
 **See Through The Noise.**
 
-TrustLens is a transparent dark pattern detector that analyzes websites to reveal psychological tricks used to manipulate users. Using NLP, regex, and psychology research, it identifies urgency, social proof, fear tactics, framing biases, and more. Empower yourself to make informed decisions online.
+[![FastAPI](https://img.shields.io/badge/Backend-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![Selenium](https://img.shields.io/badge/Scraping-Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)](https://www.selenium.dev/)
+[![Python](https://img.shields.io/badge/NLP_%26_Regex-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![GitHub Pages](https://img.shields.io/badge/Frontend-GitHub_Pages-111315?style=for-the-badge&logo=github&logoColor=white)](https://ju-pyjanvi.github.io/TrustLens/)
+[![Render](https://img.shields.io/badge/API-Render-2B7FFF?style=for-the-badge&logo=render&logoColor=white)](https://trustlens-cutx.onrender.com/docs)
+
+<p>
+  <strong>Dark Pattern Detection</strong> &nbsp;·&nbsp; <strong>Rule-Based NLP &amp; Regex</strong> &nbsp;·&nbsp; <strong>Live URL Scraping</strong> &nbsp;·&nbsp; <strong>Intent Breakdown Rings</strong>
+</p>
+
+*Transparent, Explainable Detection • Zero Black-Box Guessing • FastAPI + Selenium Backend*
 
 <p>
   <a href="https://ju-pyjanvi.github.io/TrustLens/"><strong>Live Frontend</strong></a> &nbsp;·&nbsp;
@@ -20,132 +29,111 @@ TrustLens is a transparent dark pattern detector that analyzes websites to revea
 
 ---
 
-## Table of Contents
+## 📌 What Is TrustLens?
 
-- [Introduction](#introduction)
-- [Features](#features)
-- [Tech Stack](#tech-stack)
-- [Getting Started](#getting-started)
-- [Running the Application](#running-the-application)
-- [What TrustLens Does](#what-trustlens-does)
-- [Challenges & Solutions](#challenges--solutions)
-- [Future Roadmap](#future-roadmap)
-- [Contributing](#contributing)
-- [License](#license)
-- [Contact](#contact)
+> **TrustLens exposes the psychology websites hope you won't notice.** Paste marketing copy or drop in any URL to uncover urgency traps, social proof pressure, fear tactics, and framing biases—with plain-language explanations for every single flag.
+
+Turning 18 and opening my first bank account was an exciting step into independence—until online shopping bombarded me with fake countdown timers, *"only 2 left!"* warnings, and pushy pop-ups designed to rush every decision. That sparked one question: *how many people fall for these tricks without realizing it?*
+
+**TrustLens** was built to answer that—a transparent, rule-based analyzer powered by NLP, regex, and psychology research that turns manipulative web copy into clear, readable evidence.
 
 ---
 
-## Introduction
+## ✨ Key Features
 
-Turning 18 and opening my first bank account was a milestone—an exciting step into independence. But that thrill quickly soured as I navigated the online shopping world. Everywhere I looked, websites bombarded me with fake urgency: countdown timers, "only 2 left!" messages, and manipulative offers that pushed me to decide—fast.
-
-That experience sparked a question: _How many others are falling for these tricks, unknowingly?_
-
-**TrustLens** was born to answer that question—a tool to uncover and decode the dark patterns embedded in websites and online marketing.
-
----
-
-## Features
-
-- **Analyzes entire websites** and extracts content in JSON format
-- **Detects dark patterns** including urgency tricks, social proof, fear tactics, framing bias, and conversion manipulation
-- **Highlights suspicious text** that triggers detection
-- **Provides plain-language explanations** of each detected tactic
-- **Interactive pattern cards** showing detected manipulation strategies
-- **Intent breakdown rings** visualizing psychological intent with smooth animations
-- **Text & URL analysis** - paste marketing copy or analyze entire websites
-- **Professional, minimal interface** designed for credibility and transparency
+| Feature | Description |
+| :--- | :--- |
+| **Live Website & Text Analysis** | Paste raw marketing copy or analyze any live URL—content is scraped, parsed, and returned in structured JSON |
+| **Transparent Pattern Detection** | Flags **urgency tricks**, **social proof pressure**, **fear-based persuasion**, **framing bias**, **emotional nudges**, and **conversion tactics** |
+| **Highlighted Evidence** | Pinpoints the exact phrase that triggered each rule so users can verify the flag themselves |
+| **Plain-Language Explanations** | Breaks down the psychological tactic behind each match in clear, jargon-free English |
+| **Intent Breakdown Rings** | Animated visualizations summarizing the overall psychological intent across the analyzed page |
+| **Pattern Library** | Built-in reference guide to browse common dark patterns and learn how they operate |
+| **Minimal Editorial UI** | Clean obsidian-and-white interface with Playfair Display & Inter typography built for credibility |
 
 ---
 
-## Tech Stack
+## 🔎 Dark Patterns Detected
 
-### Backend
-- **FastAPI** - High-performance Python web framework
-- **Selenium** - Web scraping with JavaScript rendering
-- **webdriver-manager** - Automatic ChromeDriver management
-- **BeautifulSoup4** - HTML parsing
-- **Requests** - HTTP client for URL fetching
-- **Uvicorn** - ASGI server
-
-### Frontend
-- **HTML5** - Semantic markup
-- **CSS3** - Modern styling with custom design tokens
-- **Vanilla JavaScript** - Interactive features and API communication
-- **Playfair Display & Inter fonts** - Professional typography
-
-### Deployment
-- **Frontend:** GitHub Pages
-- **Backend:** Render
+| Tactic | Example Trigger | Psychological Mechanism |
+| :--- | :--- | :--- |
+| **Urgency & Scarcity** | *"Only 2 rooms left!"* / countdown timers | Artificial time pressure to bypass rational comparison |
+| **Social Proof Pressure** | *"42 people are viewing this right now"* | Herd-behavior nudges implying demand or consensus |
+| **Fear Tactics (FOMO)** | *"Offer expires in 02:14 — don't miss out"* | Loss-aversion framing to trigger impulsive checkout |
+| **Framing Bias** | Highlighting savings while burying conditions | Asymmetric presentation that skews perceived value |
+| **Emotional Nudges** | Guilt, shame, or desire-driven prompts | Exploiting affective triggers over product utility |
+| **Conversion Tactics** | Pushy pop-ups, limited-time banners | Friction and visual hierarchy designed to force action |
 
 ---
 
-## Getting Started
+## 🛠️ Architecture & Tech Stack
+
+    TrustLens/
+    ├── assets/
+    │   └── trustlens-banner.svg   # Animated dark pattern scanner banner
+    └── app/
+        ├── main.py                # FastAPI entry point & route definitions
+        └── frontend/
+            └── index.html         # Static editorial UI (HTML5, CSS3, Vanilla JS)
+
+| Layer | Technology |
+| :--- | :--- |
+| **Backend** | FastAPI, Uvicorn (ASGI server) |
+| **Web Scraping** | Selenium, `webdriver-manager` (dynamic JS rendering), BeautifulSoup4, Requests |
+| **Detection Engine** | Transparent, rule-based NLP + regex patterns grounded in dark-pattern research |
+| **Frontend** | HTML5, CSS3 (custom design tokens), Vanilla JavaScript, Playfair Display & Inter |
+| **Deployment** | GitHub Pages (frontend) + Render (backend API) |
+
+---
+
+## 🚀 Getting Started
 
 ### Prerequisites
-
 - Python 3.8+
-- pip (Python package manager)
-- Git
+- `pip` and `git`
 
 ### Installation
 
-**1. Clone the repository:**
-
-    git clone https://github.com/ju-pyjanvi/trustlens.git
-    cd trustlens
-
-**2. Create a virtual environment (optional but recommended):**
+    git clone https://github.com/ju-pyjanvi/TrustLens.git
+    cd TrustLens
 
     python -m venv venv
-    source venv/bin/activate  # On Windows: venv\Scripts\activate
-
-**3. Install dependencies:**
+    source venv/bin/activate     # macOS / Linux
+    venv\Scripts\activate        # Windows
 
     pip install -r requirements.txt
 
----
-
-## Running the Application
-
-### Backend (FastAPI + Uvicorn)
-
-Start the backend server:
+### Run the Backend
 
     uvicorn app.main:app --reload
 
-The server will run at `http://localhost:8000`
+- API Server: `http://localhost:8000`
+- Swagger UI: `http://localhost:8000/docs`
+- ReDoc: `http://localhost:8000/redoc`
 
-**Interactive API Documentation:**
-- Visit `http://localhost:8000/docs` to test endpoints using Swagger UI
-- Visit `http://localhost:8000/redoc` for ReDoc documentation
+### Run the Frontend
 
-**Available Endpoints:**
-- `POST /analyze-text` - Analyze marketing copy or website text
-- `POST /analyze-url` - Analyze an entire website by URL
-
-### Frontend
-
-The frontend is a static HTML/CSS/JS application. To run locally:
-
-1. **Simple method** - Open `app/frontend/index.html` directly in your browser
-2. **Better method** - Use a local server:
+Open `app/frontend/index.html` directly in your browser, or serve it locally:
 
     python -m http.server 8080
-    # Then visit http://localhost:8080/app/frontend/
+    # Visit http://localhost:8080/app/frontend/
 
 ---
 
-## API Usage Examples
+## 📡 API Endpoints & Examples
 
-### Analyze Text
+| Method | Endpoint | Description |
+| :--- | :--- | :--- |
+| `POST` | `/analyze-text` | Analyze marketing copy or website text |
+| `POST` | `/analyze-url` | Scrape and analyze an entire website by URL |
+
+**Analyze Text:**
 
     curl -X POST "http://localhost:8000/analyze-text" \
       -H "Content-Type: application/json" \
       -d '{"text": "Only 2 rooms left! People are viewing this now"}'
 
-### Analyze URL
+**Analyze URL:**
 
     curl -X POST "http://localhost:8000/analyze-url" \
       -H "Content-Type: application/json" \
@@ -153,90 +141,47 @@ The frontend is a static HTML/CSS/JS application. To run locally:
 
 ---
 
-## What TrustLens Does
+## 🧩 Challenges & Solutions
 
-**TrustLens** is a dark pattern detector that uncovers:
-
-- **Urgency tricks** - "Only 2 left!" countdowns
-- **Social proof pressure** - "Join thousands of happy customers!"
-- **Fear-based persuasion** - Warnings about missing out
-- **Framing bias** - Highlighting benefits while hiding downsides
-- **Emotional nudges** - Appeals to guilt or desire
-- **Conversion tactics** - Pushy pop-ups, limited-time offers
-
-Using a _transparent, rule-based approach_—powered by NLP, regex logic, and psychology research—TrustLens provides:
-
-- **Pattern cards** explaining each tactic
-- **Highlighted text** that triggered detection
-- **Plain-language explanations** of what's happening
-- **Intent rings** showing the psychological goal
+| Challenge | How It Was Solved |
+| :--- | :--- |
+| **Inconsistent dark-pattern phrasing** | Iteratively tuned NLP and regex rules to reduce false positives and handle edge-case copy |
+| **Dynamically rendered websites** | Moved beyond plain BeautifulSoup parsing to **Selenium** so JS-loaded content is captured accurately |
+| **Credibility & visual tone** | Designed a calm, high-contrast editorial interface instead of loud warning banners |
+| **Response speed vs. depth** | Balanced scraping/analysis depth with smooth intent-ring and pattern-card rendering |
 
 ---
 
-## Challenges & Solutions
+## 🗺️ Future Roadmap
 
-**Detecting Complex Patterns**
-- Required extensive tuning of NLP and regex rules
-- Many patterns weren't consistent, so we iterated multiple times to improve accuracy
-
-**Web Scraping**
-- Initially used BeautifulSoup, but many sites load content dynamically
-- Transitioned to **Selenium** for real-time page data capture
-- Steep learning curve but crucial for accurate analysis
-
-**Professional Interface Design**
-- Built a clean, minimal interface to convey seriousness
-- Avoided gimmicks to maintain credibility and trust
-
-**Performance Optimization**
-- Balanced depth of analysis with server response times
-- Optimized ring animations and pattern rendering
+- [ ] Full-site crawling and behavioral logging
+- [ ] Exportable reports (**PDF**, **CSV**, **JSON**)
+- [ ] Expanded taxonomy of dark-pattern categories
+- [ ] Browser extension for real-time on-page detection
+- [ ] Research and watchdog-friendly batch analysis tools
 
 ---
 
-## Future Roadmap
-
-- **Full-site crawling** and behavioral logging
-- **Export options** - PDF, CSV, JSON reports
-- **Enhanced categorization** with more dark pattern types
-- **Browser extension** for real-time detection
-- **Expanded reach** to researchers, journalists, watchdogs, and everyday users
-
----
-
-## Contributing
-
-Contributions are welcome! To contribute:
+## 🤝 Contributing
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
+3. Commit your changes (`git commit -m "Add amazing feature"`)
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
 ---
 
-## License
+## 📬 Contact & Links
 
-This project is licensed under the MIT License. See `LICENSE` for details.
-
----
-
-## Contact
-
-For questions, feedback, or support, reach out:
 - **Email:** janviupreti08@gmail.com
-
----
-
-## Live Demo
-
-- **Frontend:** https://ju-pyjanvi.github.io/TrustLens/
+- **Live Frontend:** https://ju-pyjanvi.github.io/TrustLens/
 - **Backend API Docs:** https://trustlens-cutx.onrender.com/docs
+- **License:** MIT — see `LICENSE` for details
 
 ---
 
 <div align="center">
   <strong>Empower yourself to see through manipulation and make informed decisions online with TrustLens.</strong><br />
-  <sub><em>In essence, TrustLens is about restoring trust, one website at a time.</em></sub>
+  <sub><em>Restoring trust, one website at a time.</em></sub>
 </div>
