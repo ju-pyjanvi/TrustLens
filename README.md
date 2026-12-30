@@ -1,8 +1,22 @@
+<div align="center">
+
+<img src="./assets/trustlens-banner.svg" alt="TrustLens animated dark pattern scanner banner" width="100%" />
+
+<br />
+
 # TrustLens
 
 **See Through The Noise.**
 
 TrustLens is a transparent dark pattern detector that analyzes websites to reveal psychological tricks used to manipulate users. Using NLP, regex, and psychology research, it identifies urgency, social proof, fear tactics, framing biases, and more. Empower yourself to make informed decisions online.
+
+<p>
+  <a href="https://ju-pyjanvi.github.io/TrustLens/"><strong>Live Frontend</strong></a> &nbsp;·&nbsp;
+  <a href="https://trustlens-cutx.onrender.com/docs"><strong>Backend API Docs</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/ju-pyjanvi/TrustLens"><strong>Repository</strong></a>
+</p>
+
+</div>
 
 ---
 
@@ -13,7 +27,6 @@ TrustLens is a transparent dark pattern detector that analyzes websites to revea
 - [Tech Stack](#tech-stack)
 - [Getting Started](#getting-started)
 - [Running the Application](#running-the-application)
-- [Inspiration](#inspiration)
 - [What TrustLens Does](#what-trustlens-does)
 - [Challenges & Solutions](#challenges--solutions)
 - [Future Roadmap](#future-roadmap)
@@ -27,7 +40,7 @@ TrustLens is a transparent dark pattern detector that analyzes websites to revea
 
 Turning 18 and opening my first bank account was a milestone—an exciting step into independence. But that thrill quickly soured as I navigated the online shopping world. Everywhere I looked, websites bombarded me with fake urgency: countdown timers, "only 2 left!" messages, and manipulative offers that pushed me to decide—fast.
 
-That experience sparked a question: _How many others are falling for these tricks, unknowingly?_ 
+That experience sparked a question: _How many others are falling for these tricks, unknowingly?_
 
 **TrustLens** was born to answer that question—a tool to uncover and decode the dark patterns embedded in websites and online marketing.
 
@@ -78,22 +91,19 @@ That experience sparked a question: _How many others are falling for these trick
 
 ### Installation
 
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/ju-pyjanvi/trustlens.git
-   cd trustlens
-   ```
+**1. Clone the repository:**
 
-2. **Create a virtual environment (optional but recommended):**
-   ```bash
-   python -m venv venv
-   source venv/bin/activate  # On Windows: venv\Scripts\activate
-   ```
+    git clone https://github.com/ju-pyjanvi/trustlens.git
+    cd trustlens
 
-3. **Install dependencies:**
-   ```bash
-   pip install -r requirements.txt
-   ```
+**2. Create a virtual environment (optional but recommended):**
+
+    python -m venv venv
+    source venv/bin/activate  # On Windows: venv\Scripts\activate
+
+**3. Install dependencies:**
+
+    pip install -r requirements.txt
 
 ---
 
@@ -103,9 +113,7 @@ That experience sparked a question: _How many others are falling for these trick
 
 Start the backend server:
 
-```bash
-uvicorn app.main:app --reload
-```
+    uvicorn app.main:app --reload
 
 The server will run at `http://localhost:8000`
 
@@ -122,13 +130,10 @@ The server will run at `http://localhost:8000`
 The frontend is a static HTML/CSS/JS application. To run locally:
 
 1. **Simple method** - Open `app/frontend/index.html` directly in your browser
-
 2. **Better method** - Use a local server:
-   ```bash
-   # Python 3
-   python -m http.server 8080
-   # Then visit http://localhost:8080/app/frontend/
-   ```
+
+    python -m http.server 8080
+    # Then visit http://localhost:8080/app/frontend/
 
 ---
 
@@ -136,19 +141,15 @@ The frontend is a static HTML/CSS/JS application. To run locally:
 
 ### Analyze Text
 
-```bash
-curl -X POST "http://localhost:8000/analyze-text" \
-  -H "Content-Type: application/json" \
-  -d '{"text": "Only 2 rooms left! People are viewing this now"}'
-```
+    curl -X POST "http://localhost:8000/analyze-text" \
+      -H "Content-Type: application/json" \
+      -d '{"text": "Only 2 rooms left! People are viewing this now"}'
 
 ### Analyze URL
 
-```bash
-curl -X POST "http://localhost:8000/analyze-url" \
-  -H "Content-Type: application/json" \
-  -d '{"url": "https://www.example.com"}'
-```
+    curl -X POST "http://localhost:8000/analyze-url" \
+      -H "Content-Type: application/json" \
+      -d '{"url": "https://www.example.com"}'
 
 ---
 
@@ -235,6 +236,7 @@ For questions, feedback, or support, reach out:
 
 ---
 
-**Empower yourself to see through manipulation and make informed decisions online with TrustLens.**
-
-_In essence, TrustLens is about restoring trust, one website at a time._
+<div align="center">
+  <strong>Empower yourself to see through manipulation and make informed decisions online with TrustLens.</strong><br />
+  <sub><em>In essence, TrustLens is about restoring trust, one website at a time.</em></sub>
+</div>
