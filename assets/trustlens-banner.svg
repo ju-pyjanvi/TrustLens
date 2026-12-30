@@ -1,0 +1,117 @@
+<svg viewBox="0 0 900 240" width="900" height="240" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <filter id="tlShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#111315" flood-opacity="0.10" />
+    </filter>
+    
+    <clipPath id="cardClip">
+      <rect width="900" height="240" rx="22" />
+    </clipPath>
+    
+    <linearGradient id="scanBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2B7FFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#2B7FFF" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#2B7FFF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    
+    <rect width="900" height="240" fill="#FFFFFF" />
+
+    
+    <line x1="205" y1="44" x2="900" y2="44" stroke="#E5E7EB" stroke-width="1" />
+    <text x="236" y="27" font-family="&#39;Inter&#39;, -apple-system, sans-serif" font-size="10.5" font-weight="500" fill="#6B7280">Home</text>
+    <text x="284" y="27" font-family="&#39;Inter&#39;, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#111315">Analyzer</text>
+    <line x1="284" y1="34" x2="328" y2="34" stroke="#111315" stroke-width="1.8" />
+    <text x="348" y="27" font-family="&#39;Inter&#39;, -apple-system, sans-serif" font-size="10.5" font-weight="500" fill="#6B7280">Pattern Library</text>
+    <text x="444" y="27" font-family="&#39;Inter&#39;, -apple-system, sans-serif" font-size="10.5" font-weight="500" fill="#6B7280">About</text>
+    <text x="866" y="27" text-anchor="end" font-family="&#39;Inter&#39;, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#2B7FFF">Analyze Now</text>
+
+    
+    <rect x="0" y="0" width="205" height="240" fill="#141414" />
+
+    
+    <g transform="translate(26, 26)" stroke="#FFFFFF" stroke-width="1.6" fill="none" stroke-linejoin="round">
+      <polygon points="10,-9 19,-4 10,1 1,-4" />
+      <polyline points="1,1 10,6 19,1" />
+      <polyline points="1,6 10,11 19,6" />
+    </g>
+    <text x="54" y="31" font-family="&#39;Inter&#39;, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">TrustLens</text>
+
+    
+    <rect x="14" y="54" width="177" height="44" rx="10" fill="#3B82F6" />
+    <text x="30" y="74" font-family="&#39;Inter&#39;, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">Analyzer</text>
+    <text x="30" y="88" font-family="&#39;Inter&#39;, sans-serif" font-size="9" font-weight="400" fill="#DBEAFE">Rule-based detection</text>
+
+    
+    <text x="30" y="122" font-family="&#39;Inter&#39;, sans-serif" font-size="11" font-weight="600" fill="#E5E7EB">Pattern Library</text>
+    <text x="30" y="135" font-family="&#39;Inter&#39;, sans-serif" font-size="8.5" fill="#9CA3AF">Browse dark patterns</text>
+
+    <text x="30" y="164" font-family="&#39;Inter&#39;, sans-serif" font-size="11" font-weight="600" fill="#E5E7EB">About</text>
+    <text x="30" y="177" font-family="&#39;Inter&#39;, sans-serif" font-size="8.5" fill="#9CA3AF">Transparency in ethics</text>
+
+    
+    <line x1="14" y1="202" x2="191" y2="202" stroke="#27272A" stroke-width="1" />
+    <text x="20" y="220" font-family="&#39;Inter&#39;, sans-serif" font-size="9" font-weight="600" fill="#A1A1AA">⚡ NLP + Regex Engine</text>
+
+    
+    <g transform="translate(236, 0)">
+      <text x="0" y="102" font-family="Georgia, &#39;Playfair Display&#39;, &#39;Times New Roman&#39;, serif" font-size="42" font-weight="700" letter-spacing="-0.8" fill="#111315">See Through</text>
+      <text x="0" y="144" font-family="Georgia, &#39;Playfair Display&#39;, &#39;Times New Roman&#39;, serif" font-size="42" font-weight="700" letter-spacing="-0.8" fill="#111315">The Noise.</text>
+
+      <text x="0" y="170" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-style="italic" font-size="12.5" fill="#6B7280">Exposes the psychology websites hope you won't notice.</text>
+
+      
+      <rect x="0" y="188" width="144" height="32" rx="8" fill="#18181B" />
+      <text x="72" y="208" text-anchor="middle" font-family="&#39;Inter&#39;, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">FastAPI • Selenium</text>
+
+      
+      <text x="158" y="208" font-family="&#39;Inter&#39;, sans-serif" font-size="10.5" font-weight="600" fill="#9CA3AF">01  Pattern Detection</text>
+    </g>
+
+    
+    <g transform="translate(612, 62)" filter="url(#tlShadow)">
+      <rect x="0" y="0" width="256" height="156" rx="14" fill="#FAFAFA" stroke="#E5E7EB" stroke-width="1" />
+
+      
+      <circle cx="16" cy="18" r="3.5" fill="#EF4444" />
+      <circle cx="28" cy="18" r="3.5" fill="#F59E0B" />
+      <circle cx="40" cy="18" r="3.5" fill="#10B981" />
+      <text x="242" y="21" text-anchor="end" font-family="&#39;Inter&#39;, sans-serif" font-size="8.5" font-weight="700" fill="#2B7FFF">LIVE SCAN</text>
+      <line x1="0" y1="32" x2="256" y2="32" stroke="#E5E7EB" stroke-width="1" />
+
+      
+      <rect x="14" y="44" width="228" height="28" rx="6" fill="#FEF2F2" stroke="#FECACA" stroke-width="1" />
+      <text x="24" y="61.5" font-family="&#39;Inter&#39;, sans-serif" font-size="9.5" font-weight="600" fill="#991B1B">"Only 2 rooms left!"</text>
+      <rect x="176" y="50" width="58" height="16" rx="8" fill="#EF4444" />
+      <text x="205" y="61" text-anchor="middle" font-family="&#39;Inter&#39;, sans-serif" font-size="7.5" font-weight="700" fill="#FFFFFF">URGENCY</text>
+
+      
+      <rect x="14" y="80" width="228" height="28" rx="6" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1" />
+      <text x="24" y="97.5" font-family="&#39;Inter&#39;, sans-serif" font-size="9.5" font-weight="600" fill="#92400E">"42 viewing right now"</text>
+      <rect x="158" y="86" width="76" height="16" rx="8" fill="#F59E0B" />
+      <text x="196" y="97" text-anchor="middle" font-family="&#39;Inter&#39;, sans-serif" font-size="7.5" font-weight="700" fill="#FFFFFF">SOCIAL PROOF</text>
+
+      
+      <rect x="14" y="116" width="228" height="28" rx="6" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1" />
+      <text x="24" y="133.5" font-family="&#39;Inter&#39;, sans-serif" font-size="9.5" font-weight="600" fill="#1E40AF">"Offer expires in 02:14"</text>
+      <rect x="186" y="122" width="48" height="16" rx="8" fill="#2B7FFF" />
+      <text x="210" y="133" text-anchor="middle" font-family="&#39;Inter&#39;, sans-serif" font-size="7.5" font-weight="700" fill="#FFFFFF">FOMO</text>
+
+      
+      <g>
+        <rect x="-36" y="32" width="52" height="124" fill="url(#scanBeam)">
+          <animateTransform attributeName="transform" type="translate" values="0,0; 260,0; 0,0" dur="4.2s" repeatCount="indefinite" />
+        </rect>
+        <line x1="-10" y1="32" x2="-10" y2="156" stroke="#2B7FFF" stroke-width="2" stroke-opacity="0.75">
+          <animateTransform attributeName="transform" type="translate" values="0,0; 260,0; 0,0" dur="4.2s" repeatCount="indefinite" />
+        </line>
+      </g>
+    </g>
+  </g>
+
+  
+  <rect x="0.75" y="0.75" width="898.5" height="238.5" rx="21.25" fill="none" stroke="#E5E7EB" stroke-width="1.5" />
+</svg>
